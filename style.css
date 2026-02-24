@@ -15,7 +15,8 @@ html, body {
 
 body {
   padding-top: 70px; /* space for fixed navbar */
-  background-color: #ffffff;
+ background-color: #0b1120;
+color: white;
 }
 
 /* =========================
@@ -54,6 +55,8 @@ nav img:hover{
 nav h1 {
   color: white;
   margin-left: 10px;
+ 
+
 }
 
 nav h1 span {
@@ -168,6 +171,8 @@ nav h1 span {
 }
 
 
+
+
 /* =========================
    HERO SECTION
 ========================= */
@@ -189,6 +194,13 @@ section {
     #020b1f 100% */
   ;
 }
+section h1 {
+  transition: all 0.3s ease;
+}
+section h1:hover {
+  color: #2563eb;
+  transform: translateY(-5px);
+}
 section:hover{
     transform: translateY(-10px);
      box-shadow: rgba(0,0,0,0.25) 0px 25px 50px;
@@ -202,6 +214,10 @@ section:hover{
 
 .me span {
   color: #ee0c0c;
+  
+}
+.me span:hover {
+  color: white;
 }
 
 section img {
@@ -219,6 +235,7 @@ section img:hover {
    ABOUT ME
 ========================= */
 .about-section {
+  
   padding: 100px 10%;
   background: linear-gradient(135deg, #f8fafc, #eef2ff);
 }
